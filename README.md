@@ -31,5 +31,5 @@ terraform plan
 ## Secrets Required
 | Secret | Description |
 |--------|-------------|
-| `AKIA2ZIFLN5JZT2NPE4C` | IAM access key |
-| `cxiW3XdcmaRbYs2vIQ1jaULsxNRxH47k1RgBeBFY` | IAM secret key |
+| `AWS_ACCESS_KEY_ID` | IAM access key |
+| `AWS_SECRET_ACCESS_KEY` | IAM secret key |
