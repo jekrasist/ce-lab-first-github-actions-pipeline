@@ -26,3 +26,10 @@ terraform init
 terraform fmt -check
 terraform validate
 terraform plan
+\`\`\`
+ 
+## Secrets Required
+| Secret | Description |
+|--------|-------------|
+| `AKIA2ZIFLN5JZT2NPE4C` | IAM access key |
+| `cxiW3XdcmaRbYs2vIQ1jaULsxNRxH47k1RgBeBFY` | IAM secret key |
